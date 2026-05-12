@@ -7,3 +7,4 @@ def afficher():
     print("bonjour")
 
 afficher()
+afficher()
