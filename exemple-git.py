@@ -1,2 +1,4 @@
-print("hello")
-print("bonjour")
+def afficher():
+    print("bonjour")
+
+afficher()
